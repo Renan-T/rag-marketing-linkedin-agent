@@ -1,0 +1,21 @@
+# Demo Video - Agente Estratégico de IA com RAG
+
+Este arquivo será atualizado com o link para o vídeo demonstrativo quando disponível.
+
+## Conteúdo Esperado
+
+O vídeo demonstrativo deve incluir:
+- Visão geral da interface do agente
+- Processo de criação de briefing
+- Geração automática de estratégia
+- Visualização dos resultados
+- Exemplos de planos estratégicos gerados
+
+## Status
+
+🔜 Em breve - Link será adicionado aqui quando o vídeo estiver disponível.
+
+---
+
+**Nota:** O vídeo será totalmente anonimizado, sem exposição de dados reais de clientes ou informações sensíveis.
+
